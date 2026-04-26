@@ -1,0 +1,37 @@
+[
+    {
+        "id": 0,
+        "name": "ALPHA SERAM",
+        "img": "Untitled design (5).png",
+        "price": 430,
+        "old_price": 480
+    },
+    {
+        "id": 1,
+        "name": "JEPMEN CREAM",
+        "img": "Untitled design (6).png",
+        "price": 460,
+        "old_price": 495
+    },
+    {
+        "id": 2,
+        "name": "CENTELA SERAM",
+        "img": "Untitled design (7).png",
+        "price": 500,
+        "old_price": 540
+    },
+    {
+        "id": 3,
+        "name": "DR.WU SET",
+        "img": "Untitled design (8).png",
+        "price": 900,
+        "old_price": 1200
+    },
+    {
+        "id": 4,
+        "name": "LA TULIPE",
+        "img": "Untitled design (9).png",
+        "price": 300,
+        "old_price": 350
+    }
+]
